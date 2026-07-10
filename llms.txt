@@ -1,0 +1,27 @@
+# GroupDocs.Comparison UI for .NET
+
+> GroupDocs.Comparison UI is a rich, browser-based UI (an Angular SPA plus ASP.NET Core middleware) that works on top of GroupDocs.Comparison for .NET to compare 50+ document formats (Word, PDF, Excel, PowerPoint and more) and display the highlighted differences in a browser.
+
+This repository contains the source for the MIT-licensed `GroupDocs.Comparison.UI.*` NuGet packages, which add a ready-made document comparison UI to an ASP.NET Core application. The actual comparison is performed by the underlying GroupDocs.Comparison for .NET SDK. This is the UI layer — not the raw SDK, not the GroupDocs.Comparison Cloud REST API.
+
+## Docs
+
+- [Documentation](https://docs.groupdocs.com/comparison/net/): developer guide for GroupDocs.Comparison for .NET
+- [API Reference](https://reference.groupdocs.com/comparison/net/): full class and method reference for the underlying SDK
+- [Supported Document Formats](https://docs.groupdocs.com/comparison/net/supported-document-formats/): all formats that can be compared
+- [Licensing and Evaluation Limitations](https://docs.groupdocs.com/comparison/net/licensing-and-evaluation-limitations/): trial limits and how to set a license
+
+## Examples
+
+- [Sample app](https://github.com/groupdocs-comparison/GroupDocs.Comparison-for-.NET-UI/tree/master/samples/GroupDocs.Comparison.UI.Sample): runnable ASP.NET Core sample that wires up the UI, Self-Host API, storage, and cache
+- [README](https://github.com/groupdocs-comparison/GroupDocs.Comparison-for-.NET-UI/blob/master/README.md): full integration guide, including the `Startup`/`Program.cs` configuration and Linux dependencies
+- [How-to articles (blog)](https://blog.groupdocs.com/categories/groupdocs.comparison-product-family/): task-oriented tutorials for comparing Word, PDF, Excel, PowerPoint and other documents across platforms
+
+## Optional
+
+- [GroupDocs.Comparison.UI package](https://www.nuget.org/packages/GroupDocs.Comparison.UI): install with `dotnet add package GroupDocs.Comparison.UI`
+- [Underlying SDK (GroupDocs.Comparison)](https://www.nuget.org/packages/GroupDocs.Comparison): the engine the UI wraps
+- [Angular SPA package](https://www.npmjs.com/package/@groupdocs.examples.angular/comparison): the frontend the UI is built upon
+- [Releases](https://releases.groupdocs.com/comparison/net/): downloadable builds
+- [Free Support Forum](https://forum.groupdocs.com/c/comparison/12): ask questions and get help
+- [Temporary License](https://purchase.groupdocs.com/temporary-license/): free 30-day license for evaluation
