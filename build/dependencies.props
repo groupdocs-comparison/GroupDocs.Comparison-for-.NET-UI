@@ -16,7 +16,7 @@
   </PropertyGroup>
 
   <PropertyGroup Label="Package Versions">
-	 <GroupDocsComparison>26.5</GroupDocsComparison>
+	 <GroupDocsComparison>26.8</GroupDocsComparison>
 	 <SkiaSharpNativeAssetsLinuxNoDependencies>3.119.0</SkiaSharpNativeAssetsLinuxNoDependencies>
 
     <MicrosoftExtensionsHttp>6.0.1</MicrosoftExtensionsHttp>
