@@ -1,6 +1,6 @@
 <Project>
   <PropertyGroup Label="SDK Versions">
-    <NetVersion>net6.0</NetVersion>
+    <NetVersion>net10.0</NetVersion>
     <NetStandardVersion>netstandard2.0</NetStandardVersion>
     <LangVersion>latest</LangVersion>
   </PropertyGroup>
@@ -16,11 +16,11 @@
   </PropertyGroup>
 
   <PropertyGroup Label="Package Versions">
-	 <GroupDocsComparison>26.8</GroupDocsComparison>
+	 <GroupDocsComparison>26.12</GroupDocsComparison>
 	 <SkiaSharpNativeAssetsLinuxNoDependencies>3.119.0</SkiaSharpNativeAssetsLinuxNoDependencies>
 
     <MicrosoftExtensionsHttp>6.0.1</MicrosoftExtensionsHttp>
-    <MicrosoftAspNetCoreMvcCore>2.3.0</MicrosoftAspNetCoreMvcCore>
+    <MicrosoftAspNetCoreMvcCore>2.3.15</MicrosoftAspNetCoreMvcCore>
     <MicrosoftExtensionsDependencyInjectionAbstractions>8.0.2</MicrosoftExtensionsDependencyInjectionAbstractions>
     <MicrosoftExtensionsConfiguration>8.0.0</MicrosoftExtensionsConfiguration>
     <MicrosoftExtensionsConfigurationBinder>8.0.2</MicrosoftExtensionsConfigurationBinder>
@@ -29,7 +29,7 @@
     <NewtonsoftJson>13.0.4</NewtonsoftJson>
     <SystemTextJson>8.0.6</SystemTextJson>
 
-    <MicrosoftSourceLinkGithub>8.0.0</MicrosoftSourceLinkGithub>
+    <MicrosoftSourceLinkGithub>10.0.405</MicrosoftSourceLinkGithub>
   </PropertyGroup>
 
   <PropertyGroup Label="GroupDocs.Comparison UI Package Versions">

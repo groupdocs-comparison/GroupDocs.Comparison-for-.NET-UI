@@ -18,6 +18,7 @@
   <ItemGroup>
     <PackageReference Include="GroupDocs.Comparison" Version="$(GroupDocsComparison)" />
 	  <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="$(MicrosoftAspNetCoreMvcCore)" />
+	  <PackageReference Include="Microsoft.AspNetCore.WebUtilities" Version="2.3.15" />
 	  <PackageReference Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="$(SkiaSharpNativeAssetsLinuxNoDependencies)" />
   </ItemGroup>
 
